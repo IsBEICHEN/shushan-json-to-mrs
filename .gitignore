@@ -1,0 +1,12 @@
+# Book-source inputs, private reference data, and exported packages.
+/assets/
+/private/
+*.json
+*.jsonl
+*.mrs
+*.mrs.*
+*.zip
+*.zip.*
+*.zipx
+*.log
+.env*
